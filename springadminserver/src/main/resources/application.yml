@@ -1,0 +1,39 @@
+server:
+  port: 9090
+
+spring:
+  application:
+    name: spring-admin-server
+
+  boot:
+    admin:
+      discovery:
+        ignored-services: spring-admin-server
+
+  security:
+    user:
+      name: neel
+      password: patel
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    registry-fetch-interval-seconds: 2
+    service-url:
+      defaultZone: http://localhost:8080/eureka
+    healthcheck:
+      enabled: true
+    logging:
+      level:
+        com.netflix.discovery: DEBUG
+        com.netflix.eureka: DEBUG
+
+  instance:
+    hostname: localhost

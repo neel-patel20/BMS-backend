@@ -1,0 +1,383 @@
+2026-03-18T16:51:09.198+05:30  INFO 25312 --- [admin-service] [restartedMain] c.n.o.a.AdminServiceApplication          : Starting AdminServiceApplication using Java 21.0.7 with PID 25312 (C:\Users\NeelPatel\OneDrive - Online PSB Loans\Desktop\MicroService SpringBoot\BMS\admin-service\target\classes started by NeelPatel in C:\Users\NeelPatel\OneDrive - Online PSB Loans\Desktop\MicroService SpringBoot\BMS\admin-service)
+2026-03-18T16:51:09.214+05:30  INFO 25312 --- [admin-service] [restartedMain] c.n.o.a.AdminServiceApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-03-18T16:51:09.297+05:30  INFO 25312 --- [admin-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-18T16:51:09.298+05:30  INFO 25312 --- [admin-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-18T16:51:11.241+05:30  INFO 25312 --- [admin-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-18T16:51:11.458+05:30  INFO 25312 --- [admin-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 202 ms. Found 1 JPA repository interface.
+2026-03-18T16:51:12.005+05:30  INFO 25312 --- [admin-service] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=a38e2546-e4af-3b88-834b-f5b649378a55
+2026-03-18T16:51:12.980+05:30  INFO 25312 --- [admin-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8084 (http)
+2026-03-18T16:51:13.016+05:30  INFO 25312 --- [admin-service] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-18T16:51:13.023+05:30  INFO 25312 --- [admin-service] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-18T16:51:13.178+05:30  INFO 25312 --- [admin-service] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3879 ms
+2026-03-18T16:51:13.817+05:30  INFO 25312 --- [admin-service] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-18T16:51:13.916+05:30  INFO 25312 --- [admin-service] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-03-18T16:51:14.720+05:30  INFO 25312 --- [admin-service] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-18T16:51:14.768+05:30  INFO 25312 --- [admin-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-18T16:51:15.278+05:30  INFO 25312 --- [admin-service] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@45e7d9dd
+2026-03-18T16:51:15.282+05:30  INFO 25312 --- [admin-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-18T16:51:15.391+05:30  INFO 25312 --- [admin-service] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bms-admin]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.43
+	Default catalog/schema: bms-admin/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-18T16:51:17.056+05:30  INFO 25312 --- [admin-service] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-18T16:51:17.129+05:30  INFO 25312 --- [admin-service] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-18T16:51:17.419+05:30  INFO 25312 --- [admin-service] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-18T16:51:18.521+05:30  WARN 25312 --- [admin-service] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-18T16:51:21.802+05:30  INFO 25312 --- [admin-service] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestClient.
+2026-03-18T16:51:21.870+05:30  WARN 25312 --- [admin-service] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-18T16:51:21.911+05:30  INFO 25312 --- [admin-service] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2026-03-18T16:51:22.029+05:30  INFO 25312 --- [admin-service] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-03-18T16:51:22.063+05:30  INFO 25312 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-03-18T16:51:22.068+05:30  INFO 25312 --- [admin-service] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T16:51:22.080+05:30  INFO 25312 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-03-18T16:51:22.080+05:30  INFO 25312 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-03-18T16:51:22.080+05:30  INFO 25312 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-03-18T16:51:22.080+05:30  INFO 25312 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-03-18T16:51:22.081+05:30  INFO 25312 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-03-18T16:51:22.081+05:30  INFO 25312 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-03-18T16:51:22.081+05:30  INFO 25312 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-03-18T16:51:22.615+05:30  INFO 25312 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-03-18T16:51:22.617+05:30  INFO 25312 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-03-18T16:51:22.620+05:30  INFO 25312 --- [admin-service] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-03-18T16:51:22.623+05:30  INFO 25312 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1773832882622 with initial instances count: 5
+2026-03-18T16:51:22.628+05:30  INFO 25312 --- [admin-service] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application ADMIN-SERVICE with eureka with status UP
+2026-03-18T16:51:22.628+05:30  INFO 25312 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1773832882628, current=UP, previous=STARTING]
+2026-03-18T16:51:22.630+05:30  INFO 25312 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084: registering service...
+2026-03-18T16:51:22.664+05:30  INFO 25312 --- [admin-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8084 (http) with context path '/'
+2026-03-18T16:51:22.666+05:30  INFO 25312 --- [admin-service] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2026-03-18T16:51:22.711+05:30  INFO 25312 --- [admin-service] [restartedMain] c.n.o.a.AdminServiceApplication          : Started AdminServiceApplication in 14.298 seconds (process running for 15.776)
+2026-03-18T16:51:22.752+05:30  INFO 25312 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084 - registration status: 204
+2026-03-18T16:51:22.954+05:30  INFO 25312 --- [admin-service] [http-nio-8084-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-18T16:51:22.954+05:30  INFO 25312 --- [admin-service] [http-nio-8084-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-18T16:51:22.957+05:30  INFO 25312 --- [admin-service] [http-nio-8084-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-03-18T16:51:23.102+05:30  WARN 25312 --- [admin-service] [http-nio-8084-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource swagger-ui/index.html for request '/swagger-ui/index.html'.]
+2026-03-18T16:51:23.140+05:30  WARN 25312 --- [admin-service] [http-nio-8084-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico for request '/favicon.ico'.]
+2026-03-18T16:51:29.131+05:30  WARN 25312 --- [admin-service] [http-nio-8084-exec-4] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource swagger-ui/index.html for request '/swagger-ui/index.html'.]
+2026-03-18T16:51:29.159+05:30  WARN 25312 --- [admin-service] [http-nio-8084-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico for request '/favicon.ico'.]
+2026-03-18T16:53:26.637+05:30  INFO 21472 --- [admin-service] [restartedMain] c.n.o.a.AdminServiceApplication          : Starting AdminServiceApplication using Java 21.0.7 with PID 21472 (C:\Users\NeelPatel\OneDrive - Online PSB Loans\Desktop\MicroService SpringBoot\BMS\admin-service\target\classes started by NeelPatel in C:\Users\NeelPatel\OneDrive - Online PSB Loans\Desktop\MicroService SpringBoot\BMS\admin-service)
+2026-03-18T16:53:26.651+05:30  INFO 21472 --- [admin-service] [restartedMain] c.n.o.a.AdminServiceApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-03-18T16:53:26.729+05:30  INFO 21472 --- [admin-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-18T16:53:26.729+05:30  INFO 21472 --- [admin-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-18T16:53:28.813+05:30  INFO 21472 --- [admin-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-18T16:53:29.030+05:30  INFO 21472 --- [admin-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 206 ms. Found 1 JPA repository interface.
+2026-03-18T16:53:29.598+05:30  INFO 21472 --- [admin-service] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=10a64fb7-7877-300d-af1c-afe0630bd27b
+2026-03-18T16:53:30.623+05:30  INFO 21472 --- [admin-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8084 (http)
+2026-03-18T16:53:30.643+05:30  INFO 21472 --- [admin-service] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-18T16:53:30.643+05:30  INFO 21472 --- [admin-service] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-18T16:53:30.957+05:30  INFO 21472 --- [admin-service] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4226 ms
+2026-03-18T16:53:32.015+05:30  INFO 21472 --- [admin-service] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-18T16:53:32.142+05:30  INFO 21472 --- [admin-service] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-03-18T16:53:33.008+05:30  INFO 21472 --- [admin-service] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-18T16:53:33.054+05:30  INFO 21472 --- [admin-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-18T16:53:33.683+05:30  INFO 21472 --- [admin-service] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@26d346c3
+2026-03-18T16:53:33.689+05:30  INFO 21472 --- [admin-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-18T16:53:33.806+05:30  INFO 21472 --- [admin-service] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bms-admin]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.43
+	Default catalog/schema: bms-admin/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-18T16:53:35.098+05:30  INFO 21472 --- [admin-service] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-18T16:53:35.163+05:30  INFO 21472 --- [admin-service] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-18T16:53:35.301+05:30  INFO 21472 --- [admin-service] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-18T16:53:35.685+05:30  WARN 21472 --- [admin-service] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-18T16:53:36.589+05:30  INFO 21472 --- [admin-service] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestClient.
+2026-03-18T16:53:36.642+05:30  WARN 21472 --- [admin-service] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-18T16:53:36.654+05:30  INFO 21472 --- [admin-service] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2026-03-18T16:53:36.755+05:30  INFO 21472 --- [admin-service] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-03-18T16:53:36.791+05:30  INFO 21472 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-03-18T16:53:36.795+05:30  INFO 21472 --- [admin-service] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T16:53:36.809+05:30  INFO 21472 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-03-18T16:53:36.809+05:30  INFO 21472 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-03-18T16:53:36.809+05:30  INFO 21472 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-03-18T16:53:36.809+05:30  INFO 21472 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-03-18T16:53:36.809+05:30  INFO 21472 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-03-18T16:53:36.809+05:30  INFO 21472 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-03-18T16:53:36.809+05:30  INFO 21472 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-03-18T16:53:37.378+05:30  INFO 21472 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-03-18T16:53:37.382+05:30  INFO 21472 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-03-18T16:53:37.382+05:30  INFO 21472 --- [admin-service] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-03-18T16:53:37.382+05:30  INFO 21472 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1773833017382 with initial instances count: 6
+2026-03-18T16:53:37.390+05:30  INFO 21472 --- [admin-service] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application ADMIN-SERVICE with eureka with status UP
+2026-03-18T16:53:37.390+05:30  INFO 21472 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1773833017390, current=UP, previous=STARTING]
+2026-03-18T16:53:37.396+05:30  INFO 21472 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084: registering service...
+2026-03-18T16:53:37.424+05:30  INFO 21472 --- [admin-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8084 (http) with context path '/'
+2026-03-18T16:53:37.426+05:30  INFO 21472 --- [admin-service] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2026-03-18T16:53:37.451+05:30  INFO 21472 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084 - registration status: 204
+2026-03-18T16:53:37.453+05:30  INFO 21472 --- [admin-service] [restartedMain] c.n.o.a.AdminServiceApplication          : Started AdminServiceApplication in 11.607 seconds (process running for 12.983)
+2026-03-18T16:53:37.925+05:30  INFO 21472 --- [admin-service] [http-nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-18T16:53:37.925+05:30  INFO 21472 --- [admin-service] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-18T16:53:37.927+05:30  INFO 21472 --- [admin-service] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-03-18T16:53:39.651+05:30  INFO 21472 --- [admin-service] [http-nio-8084-exec-6] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 945 ms
+2026-03-18T16:58:25.630+05:30  INFO 21472 --- [admin-service] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application ADMIN-SERVICE with eureka with status DOWN
+2026-03-18T16:58:25.631+05:30  INFO 21472 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1773833305631, current=DOWN, previous=UP]
+2026-03-18T16:58:25.631+05:30  INFO 21472 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084: registering service...
+2026-03-18T16:58:25.635+05:30  INFO 21472 --- [admin-service] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-18T16:58:25.641+05:30  INFO 21472 --- [admin-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-03-18T16:58:25.647+05:30  INFO 21472 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084 - registration status: 204
+2026-03-18T16:58:25.649+05:30  INFO 21472 --- [admin-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-18T16:58:25.653+05:30  INFO 21472 --- [admin-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-18T16:58:25.664+05:30  INFO 21472 --- [admin-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-03-18T16:58:25.665+05:30  INFO 21472 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-03-18T16:58:28.677+05:30  INFO 21472 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-03-18T16:58:28.694+05:30  INFO 21472 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084 - deregister  status: 200
+2026-03-18T16:58:28.694+05:30  INFO 21472 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2026-03-18T16:58:37.994+05:30  INFO 20524 --- [admin-service] [restartedMain] c.n.o.a.AdminServiceApplication          : Starting AdminServiceApplication using Java 21.0.7 with PID 20524 (C:\Users\NeelPatel\OneDrive - Online PSB Loans\Desktop\MicroService SpringBoot\BMS\admin-service\target\classes started by NeelPatel in C:\Users\NeelPatel\OneDrive - Online PSB Loans\Desktop\MicroService SpringBoot\BMS\admin-service)
+2026-03-18T16:58:38.000+05:30  INFO 20524 --- [admin-service] [restartedMain] c.n.o.a.AdminServiceApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-03-18T16:58:38.104+05:30  INFO 20524 --- [admin-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-18T16:58:38.104+05:30  INFO 20524 --- [admin-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-18T16:58:40.125+05:30  INFO 20524 --- [admin-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-18T16:58:40.345+05:30  INFO 20524 --- [admin-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 202 ms. Found 1 JPA repository interface.
+2026-03-18T16:58:41.913+05:30  INFO 20524 --- [admin-service] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=10a64fb7-7877-300d-af1c-afe0630bd27b
+2026-03-18T16:58:43.450+05:30  INFO 20524 --- [admin-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8084 (http)
+2026-03-18T16:58:43.486+05:30  INFO 20524 --- [admin-service] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-18T16:58:43.487+05:30  INFO 20524 --- [admin-service] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-18T16:58:43.714+05:30  INFO 20524 --- [admin-service] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 5608 ms
+2026-03-18T16:58:44.622+05:30  INFO 20524 --- [admin-service] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-18T16:58:44.771+05:30  INFO 20524 --- [admin-service] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-03-18T16:58:45.702+05:30  INFO 20524 --- [admin-service] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-18T16:58:45.744+05:30  INFO 20524 --- [admin-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-18T16:58:46.235+05:30  INFO 20524 --- [admin-service] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1ff27162
+2026-03-18T16:58:46.237+05:30  INFO 20524 --- [admin-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-18T16:58:46.380+05:30  INFO 20524 --- [admin-service] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bms-admin]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.43
+	Default catalog/schema: bms-admin/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-18T16:58:47.740+05:30  INFO 20524 --- [admin-service] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-18T16:58:47.828+05:30  INFO 20524 --- [admin-service] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-18T16:58:47.978+05:30  INFO 20524 --- [admin-service] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-18T16:58:49.461+05:30  WARN 20524 --- [admin-service] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-18T16:58:50.976+05:30  INFO 20524 --- [admin-service] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestClient.
+2026-03-18T16:58:51.028+05:30  WARN 20524 --- [admin-service] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-18T16:58:51.031+05:30  INFO 20524 --- [admin-service] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2026-03-18T16:58:51.153+05:30  INFO 20524 --- [admin-service] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-03-18T16:58:51.186+05:30  INFO 20524 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-03-18T16:58:51.193+05:30  INFO 20524 --- [admin-service] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T16:58:51.199+05:30  INFO 20524 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-03-18T16:58:51.199+05:30  INFO 20524 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-03-18T16:58:51.199+05:30  INFO 20524 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-03-18T16:58:51.199+05:30  INFO 20524 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-03-18T16:58:51.206+05:30  INFO 20524 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-03-18T16:58:51.207+05:30  INFO 20524 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-03-18T16:58:51.208+05:30  INFO 20524 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-03-18T16:58:51.643+05:30  INFO 20524 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-03-18T16:58:51.643+05:30  INFO 20524 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-03-18T16:58:51.660+05:30  INFO 20524 --- [admin-service] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-03-18T16:58:51.662+05:30  INFO 20524 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1773833331662 with initial instances count: 5
+2026-03-18T16:58:51.668+05:30  INFO 20524 --- [admin-service] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application ADMIN-SERVICE with eureka with status UP
+2026-03-18T16:58:51.669+05:30  INFO 20524 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1773833331669, current=UP, previous=STARTING]
+2026-03-18T16:58:51.673+05:30  INFO 20524 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084: registering service...
+2026-03-18T16:58:51.723+05:30  INFO 20524 --- [admin-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8084 (http) with context path '/'
+2026-03-18T16:58:51.725+05:30  INFO 20524 --- [admin-service] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2026-03-18T16:58:51.754+05:30  INFO 20524 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084 - registration status: 204
+2026-03-18T16:58:51.773+05:30  INFO 20524 --- [admin-service] [restartedMain] c.n.o.a.AdminServiceApplication          : Started AdminServiceApplication in 14.752 seconds (process running for 17.832)
+2026-03-18T16:59:01.938+05:30  INFO 20524 --- [admin-service] [http-nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-18T16:59:01.940+05:30  INFO 20524 --- [admin-service] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-18T16:59:01.942+05:30  INFO 20524 --- [admin-service] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-03-18T17:03:51.218+05:30  INFO 20524 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T17:05:03.366+05:30  INFO 20524 --- [admin-service] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application ADMIN-SERVICE with eureka with status DOWN
+2026-03-18T17:05:03.366+05:30  INFO 20524 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1773833703366, current=DOWN, previous=UP]
+2026-03-18T17:05:03.367+05:30  INFO 20524 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084: registering service...
+2026-03-18T17:05:03.371+05:30  INFO 20524 --- [admin-service] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-18T17:05:03.375+05:30  INFO 20524 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084 - registration status: 204
+2026-03-18T17:05:03.379+05:30  INFO 20524 --- [admin-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-03-18T17:05:03.386+05:30  INFO 20524 --- [admin-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-18T17:05:03.390+05:30  INFO 20524 --- [admin-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-18T17:05:03.400+05:30  INFO 20524 --- [admin-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-03-18T17:05:03.400+05:30  INFO 20524 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-03-18T17:05:06.413+05:30  INFO 20524 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-03-18T17:05:06.430+05:30  INFO 20524 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084 - deregister  status: 200
+2026-03-18T17:05:06.431+05:30  INFO 20524 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2026-03-18T17:05:16.391+05:30  INFO 14676 --- [admin-service] [restartedMain] c.n.o.a.AdminServiceApplication          : Starting AdminServiceApplication using Java 21.0.7 with PID 14676 (C:\Users\NeelPatel\OneDrive - Online PSB Loans\Desktop\MicroService SpringBoot\BMS\admin-service\target\classes started by NeelPatel in C:\Users\NeelPatel\OneDrive - Online PSB Loans\Desktop\MicroService SpringBoot\BMS\admin-service)
+2026-03-18T17:05:16.396+05:30  INFO 14676 --- [admin-service] [restartedMain] c.n.o.a.AdminServiceApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-03-18T17:05:16.647+05:30  INFO 14676 --- [admin-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-18T17:05:16.647+05:30  INFO 14676 --- [admin-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-18T17:05:18.942+05:30  INFO 14676 --- [admin-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-18T17:05:19.177+05:30  INFO 14676 --- [admin-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 218 ms. Found 1 JPA repository interface.
+2026-03-18T17:05:19.775+05:30  INFO 14676 --- [admin-service] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=10a64fb7-7877-300d-af1c-afe0630bd27b
+2026-03-18T17:05:20.887+05:30  INFO 14676 --- [admin-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8084 (http)
+2026-03-18T17:05:20.923+05:30  INFO 14676 --- [admin-service] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-18T17:05:20.927+05:30  INFO 14676 --- [admin-service] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-18T17:05:21.088+05:30  INFO 14676 --- [admin-service] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4440 ms
+2026-03-18T17:05:22.700+05:30  INFO 14676 --- [admin-service] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-18T17:05:22.838+05:30  INFO 14676 --- [admin-service] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-03-18T17:05:23.781+05:30  INFO 14676 --- [admin-service] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-18T17:05:23.835+05:30  INFO 14676 --- [admin-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-18T17:05:24.632+05:30  INFO 14676 --- [admin-service] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@199d15c8
+2026-03-18T17:05:24.635+05:30  INFO 14676 --- [admin-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-18T17:05:24.778+05:30  INFO 14676 --- [admin-service] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bms-admin]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.43
+	Default catalog/schema: bms-admin/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-18T17:05:26.327+05:30  INFO 14676 --- [admin-service] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-18T17:05:26.410+05:30  INFO 14676 --- [admin-service] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-18T17:05:26.583+05:30  INFO 14676 --- [admin-service] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-18T17:05:27.202+05:30  WARN 14676 --- [admin-service] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-18T17:05:28.432+05:30  INFO 14676 --- [admin-service] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestClient.
+2026-03-18T17:05:28.491+05:30  WARN 14676 --- [admin-service] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-18T17:05:28.499+05:30  INFO 14676 --- [admin-service] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2026-03-18T17:05:29.427+05:30  INFO 14676 --- [admin-service] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-03-18T17:05:29.580+05:30  INFO 14676 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-03-18T17:05:29.595+05:30  INFO 14676 --- [admin-service] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T17:05:29.627+05:30  INFO 14676 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-03-18T17:05:29.629+05:30  INFO 14676 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-03-18T17:05:29.629+05:30  INFO 14676 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-03-18T17:05:29.629+05:30  INFO 14676 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-03-18T17:05:29.629+05:30  INFO 14676 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-03-18T17:05:29.629+05:30  INFO 14676 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-03-18T17:05:29.629+05:30  INFO 14676 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-03-18T17:05:30.192+05:30  INFO 14676 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-03-18T17:05:30.192+05:30  INFO 14676 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-03-18T17:05:30.192+05:30  INFO 14676 --- [admin-service] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-03-18T17:05:30.207+05:30  INFO 14676 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1773833730206 with initial instances count: 6
+2026-03-18T17:05:30.211+05:30  INFO 14676 --- [admin-service] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application ADMIN-SERVICE with eureka with status UP
+2026-03-18T17:05:30.211+05:30  INFO 14676 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1773833730211, current=UP, previous=STARTING]
+2026-03-18T17:05:30.213+05:30  INFO 14676 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084: registering service...
+2026-03-18T17:05:30.240+05:30  INFO 14676 --- [admin-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8084 (http) with context path '/'
+2026-03-18T17:05:30.242+05:30  INFO 14676 --- [admin-service] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2026-03-18T17:05:30.276+05:30  INFO 14676 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084 - registration status: 204
+2026-03-18T17:05:30.281+05:30  INFO 14676 --- [admin-service] [restartedMain] c.n.o.a.AdminServiceApplication          : Started AdminServiceApplication in 16.039 seconds (process running for 17.563)
+2026-03-18T17:05:30.439+05:30  INFO 14676 --- [admin-service] [http-nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-18T17:05:30.439+05:30  INFO 14676 --- [admin-service] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-18T17:05:30.444+05:30  INFO 14676 --- [admin-service] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-03-18T17:05:31.096+05:30  INFO 14676 --- [admin-service] [http-nio-8084-exec-8] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 289 ms
+2026-03-18T17:07:24.788+05:30  INFO 14676 --- [admin-service] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application ADMIN-SERVICE with eureka with status DOWN
+2026-03-18T17:07:24.788+05:30  INFO 14676 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1773833844788, current=DOWN, previous=UP]
+2026-03-18T17:07:24.791+05:30  INFO 14676 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084: registering service...
+2026-03-18T17:07:24.796+05:30  INFO 14676 --- [admin-service] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-18T17:07:24.800+05:30  INFO 14676 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084 - registration status: 204
+2026-03-18T17:07:24.802+05:30  INFO 14676 --- [admin-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-03-18T17:07:24.809+05:30  INFO 14676 --- [admin-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-18T17:07:24.813+05:30  INFO 14676 --- [admin-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-18T17:07:24.821+05:30  INFO 14676 --- [admin-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-03-18T17:07:24.822+05:30  INFO 14676 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-03-18T17:07:27.831+05:30  INFO 14676 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-03-18T17:07:27.849+05:30  INFO 14676 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084 - deregister  status: 200
+2026-03-18T17:07:27.849+05:30  INFO 14676 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2026-03-18T17:07:36.642+05:30  INFO 5752 --- [admin-service] [restartedMain] c.n.o.a.AdminServiceApplication          : Starting AdminServiceApplication using Java 21.0.7 with PID 5752 (C:\Users\NeelPatel\OneDrive - Online PSB Loans\Desktop\MicroService SpringBoot\BMS\admin-service\target\classes started by NeelPatel in C:\Users\NeelPatel\OneDrive - Online PSB Loans\Desktop\MicroService SpringBoot\BMS\admin-service)
+2026-03-18T17:07:36.654+05:30  INFO 5752 --- [admin-service] [restartedMain] c.n.o.a.AdminServiceApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-03-18T17:07:36.776+05:30  INFO 5752 --- [admin-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-18T17:07:36.778+05:30  INFO 5752 --- [admin-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-18T17:07:38.700+05:30  INFO 5752 --- [admin-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-18T17:07:39.032+05:30  INFO 5752 --- [admin-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 306 ms. Found 1 JPA repository interface.
+2026-03-18T17:07:39.597+05:30  INFO 5752 --- [admin-service] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=10a64fb7-7877-300d-af1c-afe0630bd27b
+2026-03-18T17:07:40.531+05:30  INFO 5752 --- [admin-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8084 (http)
+2026-03-18T17:07:40.564+05:30  INFO 5752 --- [admin-service] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-18T17:07:40.565+05:30  INFO 5752 --- [admin-service] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-18T17:07:40.776+05:30  INFO 5752 --- [admin-service] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3996 ms
+2026-03-18T17:07:42.621+05:30  INFO 5752 --- [admin-service] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-18T17:07:42.799+05:30  INFO 5752 --- [admin-service] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-03-18T17:07:43.633+05:30  INFO 5752 --- [admin-service] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-18T17:07:43.676+05:30  INFO 5752 --- [admin-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-18T17:07:44.187+05:30  INFO 5752 --- [admin-service] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6a21a9f0
+2026-03-18T17:07:44.191+05:30  INFO 5752 --- [admin-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-18T17:07:44.319+05:30  INFO 5752 --- [admin-service] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bms-admin]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.43
+	Default catalog/schema: bms-admin/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-18T17:07:45.540+05:30  INFO 5752 --- [admin-service] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-18T17:07:45.605+05:30  INFO 5752 --- [admin-service] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-18T17:07:45.738+05:30  INFO 5752 --- [admin-service] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-18T17:07:46.338+05:30  WARN 5752 --- [admin-service] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-18T17:07:47.652+05:30  INFO 5752 --- [admin-service] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestClient.
+2026-03-18T17:07:47.719+05:30  WARN 5752 --- [admin-service] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-18T17:07:47.729+05:30  INFO 5752 --- [admin-service] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2026-03-18T17:07:48.313+05:30  INFO 5752 --- [admin-service] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-03-18T17:07:48.337+05:30  INFO 5752 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-03-18T17:07:48.342+05:30  INFO 5752 --- [admin-service] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T17:07:48.356+05:30  INFO 5752 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-03-18T17:07:48.356+05:30  INFO 5752 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-03-18T17:07:48.356+05:30  INFO 5752 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-03-18T17:07:48.356+05:30  INFO 5752 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-03-18T17:07:48.356+05:30  INFO 5752 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-03-18T17:07:48.356+05:30  INFO 5752 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-03-18T17:07:48.356+05:30  INFO 5752 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-03-18T17:07:48.755+05:30  INFO 5752 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-03-18T17:07:48.755+05:30  INFO 5752 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-03-18T17:07:48.755+05:30  INFO 5752 --- [admin-service] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-03-18T17:07:48.770+05:30  INFO 5752 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1773833868770 with initial instances count: 5
+2026-03-18T17:07:48.770+05:30  INFO 5752 --- [admin-service] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application ADMIN-SERVICE with eureka with status UP
+2026-03-18T17:07:48.770+05:30  INFO 5752 --- [admin-service] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1773833868770, current=UP, previous=STARTING]
+2026-03-18T17:07:48.770+05:30  INFO 5752 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084: registering service...
+2026-03-18T17:07:48.817+05:30  INFO 5752 --- [admin-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8084 (http) with context path '/'
+2026-03-18T17:07:48.819+05:30  INFO 5752 --- [admin-service] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2026-03-18T17:07:48.839+05:30  INFO 5752 --- [admin-service] [restartedMain] c.n.o.a.AdminServiceApplication          : Started AdminServiceApplication in 13.4 seconds (process running for 15.414)
+2026-03-18T17:07:48.847+05:30  INFO 5752 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084 - registration status: 204
+2026-03-18T17:08:01.356+05:30  INFO 5752 --- [admin-service] [http-nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-18T17:08:01.356+05:30  INFO 5752 --- [admin-service] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-18T17:08:01.360+05:30  INFO 5752 --- [admin-service] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-03-18T17:12:48.367+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T17:17:48.377+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T17:22:48.388+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T17:27:48.393+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T17:32:48.401+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T17:37:48.404+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T17:42:48.405+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T17:47:48.411+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T17:52:48.425+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T17:57:48.440+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T18:02:48.454+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T18:07:48.469+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T18:12:48.473+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T18:17:48.485+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T18:22:48.494+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T18:27:48.510+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T18:32:48.518+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T18:35:39.003+05:30  WARN 5752 --- [admin-service] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m23s392ms931µs700ns).
+2026-03-18T18:38:41.839+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T18:43:41.856+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T18:48:41.860+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T18:53:41.864+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T18:58:41.884+05:30  INFO 5752 --- [admin-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-18T19:01:46.976+05:30  INFO 5752 --- [admin-service] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application ADMIN-SERVICE with eureka with status DOWN
+2026-03-18T19:01:46.977+05:30  INFO 5752 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1773840706977, current=DOWN, previous=UP]
+2026-03-18T19:01:46.977+05:30  INFO 5752 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084: registering service...
+2026-03-18T19:01:46.988+05:30  INFO 5752 --- [admin-service] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-18T19:01:47.003+05:30  INFO 5752 --- [admin-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084 - registration status: 204
+2026-03-18T19:01:47.006+05:30  INFO 5752 --- [admin-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-03-18T19:01:47.026+05:30  INFO 5752 --- [admin-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-18T19:01:47.033+05:30  INFO 5752 --- [admin-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-18T19:01:47.051+05:30  INFO 5752 --- [admin-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-03-18T19:01:47.052+05:30  INFO 5752 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-03-18T19:01:50.055+05:30  WARN 5752 --- [admin-service] [DiscoveryClient-%d] c.netflix.discovery.TimedSupervisorTask  : task supervisor shutting down, can't accept the task
+2026-03-18T19:01:50.056+05:30  INFO 5752 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-03-18T19:01:50.071+05:30  INFO 5752 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ADMIN-SERVICE/CWDT062:admin-service:8084 - deregister  status: 200
+2026-03-18T19:01:50.072+05:30  INFO 5752 --- [admin-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
