@@ -14,4 +14,6 @@ public interface DonorService {
 ////    public List<DonorProxy> getDonationHistory(Long id);
 //
     public String updateDonor(DonorReqProxy donorReqProxy);
+
+
 }

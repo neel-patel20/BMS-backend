@@ -10,11 +10,13 @@ import org.springframework.core.Ordered;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.server.reactive.ServerHttpResponse;
+import org.springframework.stereotype.Component;
 import org.springframework.web.server.ServerWebExchange;
 import reactor.core.publisher.Mono;
 
 import java.util.List;
 
+@Component
 public class JwtAuthenticationFilter implements GlobalFilter, Ordered {
 
     @Autowired
@@ -30,6 +32,8 @@ public class JwtAuthenticationFilter implements GlobalFilter, Ordered {
 
         String path = exchange.getRequest().getURI().getPath();
 
+        System.out.println("Path :" + path);
+
         // ✅ 1. Skip public endpoints
         if (PUBLIC_ENDPOINTS.stream().anyMatch(path::startsWith)) {
             return chain.filter(exchange);
@@ -41,6 +45,7 @@ public class JwtAuthenticationFilter implements GlobalFilter, Ordered {
                 .getFirst(HttpHeaders.AUTHORIZATION);
 
         if (authHeader == null || !authHeader.startsWith("Bearer ")) {
+            System.out.println("Bearer token check");
             return onError(exchange,  HttpStatus.UNAUTHORIZED);
         }
 
@@ -48,29 +53,39 @@ public class JwtAuthenticationFilter implements GlobalFilter, Ordered {
 
         // ✅ 3. Validate token
         if (!jwtUtil.isTokenValid(token)) {
+            System.out.println("check validate token");
+            System.out.println("Token: "+token);
             return onError(exchange,  HttpStatus.UNAUTHORIZED);
         }
 
         // ✅ 4. Extract claims
         Claims claims = jwtUtil.extractClaims(token);
+
+        System.out.println("Claims "+ claims);
         String username = claims.getSubject();
-        List<String> roles = claims.get("roles", List.class);
-
-        if (roles == null || roles.isEmpty()) {
-            return onError(exchange, HttpStatus.FORBIDDEN);
-        }
-
-        // ✅ 5. Role-based authorization
-        if (path.startsWith("/admin") && !roles.contains("ADMIN")) {
-            return onError(exchange, HttpStatus.FORBIDDEN);
-        }
-
-        if (path.startsWith("/user") && !roles.contains("USER")) {
-            return onError(exchange,  HttpStatus.FORBIDDEN);
-        }
-        if (path.startsWith("/hospital") && (!roles.contains("HOSPITAL") || !roles.contains("ADMIN"))) {
-            return onError(exchange,  HttpStatus.FORBIDDEN);
-        }
+        List<String> roles = claims.get("role", List.class);
+//
+//        if (roles == null || roles.isEmpty()) {
+//            return onError(exchange, HttpStatus.FORBIDDEN);
+//        }
+//
+//        // ✅ 5. Role-based authorization
+//        if (path.startsWith("/admin") && !roles.contains("ADMIN")) {
+//            return onError(exchange, HttpStatus.FORBIDDEN);
+//        }
+//
+//        if (path.startsWith("/auth-admin") && !roles.contains("ADMIN")) {
+//            return onError(exchange, HttpStatus.FORBIDDEN);
+//        }
+//
+//        if (path.startsWith("/user") && !roles.contains("USER")) {
+//            return onError(exchange,  HttpStatus.FORBIDDEN);
+//        }
+//        System.out.println("checking hospital");
+//
+//        if (path.startsWith("/hospital") && !roles.contains("HOSPITAL")) {
+//            return onError(exchange, HttpStatus.FORBIDDEN);
+//        }
 
 
 

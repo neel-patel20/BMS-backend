@@ -13,7 +13,7 @@ import org.springframework.web.client.RestTemplate;
 import java.util.List;
 
 @RestController
-@RequestMapping("/bloodstock")
+@RequestMapping("/admin/blood-stock")
 public class BloodStockController {
 
     // Injection of RestTemplate into class
