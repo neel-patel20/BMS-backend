@@ -8,6 +8,7 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="springbootadmin" />
+        <module name="ConfigServer" />
       </profile>
       <profile name="Annotation profile for service-gateway" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
@@ -16,17 +17,26 @@
         <processorPath useClasspath="false">
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.34/lombok-1.18.34.jar" />
         </processorPath>
+        <module name="service-gateway" />
+      </profile>
+      <profile name="Annotation profile for auth-service" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
+        </processorPath>
         <module name="hospital-service" />
         <module name="auth-service" />
         <module name="donor-service" />
-        <module name="service-gateway" />
-        <module name="service-registry" />
         <module name="admin-service" />
+        <module name="service-registry" />
       </profile>
     </annotationProcessing>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="ConfigServer" options="-parameters" />
       <module name="admin-service" options="-parameters" />
       <module name="auth-service" options="-parameters" />
       <module name="donor-service" options="-parameters" />

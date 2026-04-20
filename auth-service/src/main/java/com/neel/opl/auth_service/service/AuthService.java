@@ -1,15 +1,15 @@
 package com.neel.opl.auth_service.service;
 
 import com.neel.opl.auth_service.proxy.*;
-import org.jspecify.annotations.Nullable;
 
 public interface AuthService {
-    public String signUp(SignUpReqProxy usersReqProxy);
+    Long signUp(SignUpReqProxy usersReqProxy);
 
-    public LoginResponse login(LoginReqProxy loginReqProxy);
+    LoginResponse login(LoginReqProxy loginReqProxy);
 
-    public String forgotPass(String email);
-    public String verifyOtp(VerifyOtpReq verifyOtpReq);
+    String forgotPassword(String email);
 
-     Boolean validateToken(String jwttoken);
+    String resetPassword(ResetPasswordReq resetPasswordReq);
+
+    Boolean validateToken(String jwttoken);
 }

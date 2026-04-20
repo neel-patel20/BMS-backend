@@ -20,6 +20,9 @@ public class Hospital {
     private Long id;
 
     private String hospitalName;
+    @Column(unique = true)
+    private Long userId;
+    @Column(unique = true)
     private String email;
     private String phone;
     private String licenseNumber;

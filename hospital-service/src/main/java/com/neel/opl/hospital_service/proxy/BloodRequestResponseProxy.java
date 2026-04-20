@@ -18,6 +18,5 @@ public class BloodRequestResponseProxy {
     private Double blood_qty;
     private LocalDate required_date;
     private BloodReqStatus status;
-    private Long hospital;
     private String hosptial_name;
 }

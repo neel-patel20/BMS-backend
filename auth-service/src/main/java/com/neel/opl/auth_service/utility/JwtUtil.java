@@ -17,8 +17,11 @@ import java.util.function.Function;
 
 @Service
 public class JwtUtil {
-    private final String SECRET_KEY="VQ8PqaN_tJUZq1c6Z0N5P2O-odPB4e7-zgEkyUZYYWc";
 
+    private final String SECRET_KEY = "VQ8PqaN_tJUZq1c6Z0N5P2O-odPB4e7-zgEkyUZYYWc";
+
+    // Token validity: 10 minutes
+    private static final long TOKEN_VALIDITY_MS = 1000L * 60 * 10;
 
     public String extractUsername(String token) {
         return extractClaim(token, Claims::getSubject);
@@ -29,21 +32,19 @@ public class JwtUtil {
     }
 
     public <T> T extractClaim(String token, Function<Claims, T> claimsResolver) {
-        final Claims claims = extractAllClaims(token);
-        return claimsResolver.apply(claims);
+        return claimsResolver.apply(extractAllClaims(token));
     }
 
     public String generateToken(UserDetails userDetails) {
         Map<String, Object> claims = new HashMap<>();
         Collection<? extends GrantedAuthority> authorities = userDetails.getAuthorities();
-
-        claims.put("role",authorities.stream().map(GrantedAuthority::getAuthority).toList());
+        claims.put("role", authorities.stream().map(GrantedAuthority::getAuthority).toList());
         return createToken(claims, userDetails.getUsername());
     }
 
     public Boolean validateToken(String token, UserDetails userDetails) {
         final String username = extractUsername(token);
-        return (username.equals(userDetails.getUsername()) && !isTokenExpired(token));
+        return username.equals(userDetails.getUsername()) && !isTokenExpired(token);
     }
 
     private Claims extractAllClaims(String token) {
@@ -57,9 +58,7 @@ public class JwtUtil {
     private SecretKey signingKey() {
         byte[] keyBytes = Decoders.BASE64URL.decode(SECRET_KEY);
         return Keys.hmacShaKeyFor(keyBytes);
-
     }
-
 
     private Boolean isTokenExpired(String token) {
         return extractExpiration(token).before(new Date());
@@ -70,15 +69,12 @@ public class JwtUtil {
         return Jwts.builder()
                 .header()
                 .type("jwt")
-                .add("id", "neel")
                 .and()
                 .claims(claims)
                 .subject(subject)
                 .issuedAt(new Date(now))
-                .expiration(new Date(now + 1000L * 60 * 60 * 10 )) // 10 hours
-                .signWith(signingKey(),Jwts.SIG.HS256)
+                .expiration(new Date(now + TOKEN_VALIDITY_MS))
+                .signWith(signingKey(), Jwts.SIG.HS256)
                 .compact();
     }
-
 }
- 

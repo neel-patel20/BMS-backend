@@ -2,6 +2,8 @@ package com.neel.opl.auth_service.globalexception;
 
 
 import com.neel.opl.auth_service.exception.Response;
+import com.neel.opl.auth_service.myexceptions.AccountLockedException;
+import com.neel.opl.auth_service.myexceptions.AccountNotApprovedException;
 import com.neel.opl.auth_service.myexceptions.NotFoundException;
 import jakarta.persistence.EntityNotFoundException;
 import jakarta.servlet.http.HttpServletRequest;
@@ -31,6 +33,27 @@ public class GlobalExceptionHandler {
         rs.setDateTime(ex.getLocalDateTime());
         rs.setPath(req.getRequestURI());
         return new ResponseEntity<>(rs, HttpStatus.NOT_FOUND);
+    }
+
+    @ExceptionHandler(AccountLockedException.class)
+    public ResponseEntity<Response> handleAccountLocked(AccountLockedException ex, HttpServletRequest req) {
+        Response rs = new Response();
+        rs.setMessage("Account is locked. Try again in " + ex.getRemainingMinutes() + " min " + ex.getRemainingSeconds() + " sec.");
+        rs.setStatus(String.valueOf(HttpStatus.LOCKED));
+        rs.setDateTime(LocalDateTime.now());
+        rs.setPath(req.getRequestURI());
+        return new ResponseEntity<>(rs, HttpStatus.LOCKED);
+    }
+
+    @ExceptionHandler(AccountNotApprovedException.class)
+    public ResponseEntity<Response> handleAccountNotApproved(AccountNotApprovedException ex, HttpServletRequest req) {
+        // PENDING → 403 Forbidden, REJECTED → 403 Forbidden
+        Response rs = new Response();
+        rs.setMessage(ex.getMessage());
+        rs.setStatus(String.valueOf(HttpStatus.FORBIDDEN));
+        rs.setDateTime(LocalDateTime.now());
+        rs.setPath(req.getRequestURI());
+        return new ResponseEntity<>(rs, HttpStatus.FORBIDDEN);
     }
 
     @ExceptionHandler(MethodArgumentNotValidException.class)

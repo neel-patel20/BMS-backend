@@ -2,10 +2,12 @@ package com.neel.opl.admin_service.controller;
 
 import com.neel.opl.admin_service.service.ApprovalService;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.cloud.context.config.annotation.RefreshScope;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
+@RefreshScope
 @RequestMapping("admin/admin-approve")
 public class AdminController {
 
@@ -29,5 +31,7 @@ public class AdminController {
         System.out.println("Message: "+s);
         return ResponseEntity.ok(s);
     }
+
+
 
 }

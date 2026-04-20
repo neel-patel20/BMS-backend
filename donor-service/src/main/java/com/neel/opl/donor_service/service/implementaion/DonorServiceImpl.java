@@ -3,16 +3,19 @@ package com.neel.opl.donor_service.service.implementaion;
 import com.neel.opl.donor_service.Utility.MapperUtils;
 import com.neel.opl.donor_service.entity.Donor;
 import com.neel.opl.donor_service.proxy.DonorReqProxy;
+import com.neel.opl.donor_service.proxy.PageResponse;
 import com.neel.opl.donor_service.repository.DonorRepo;
 import com.neel.opl.donor_service.service.DonorService;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.PageRequest;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
 import java.util.Optional;
 
 @Service
-public class DonorServiceImpl implements DonorService {
+public class DonorServiceImpl implements DonorService{
+
     @Autowired
     private DonorRepo donorRepo;
 
@@ -28,13 +31,12 @@ public class DonorServiceImpl implements DonorService {
     }
 
     @Override
-    public List<DonorReqProxy> getAllDonor() {
-        List<Donor> allDonor = donorRepo.findAll();
-
-        List<DonorReqProxy> donorList = allDonor.stream().map(d -> mapperUtils.getDonorProxy(d)).toList();
-        return donorList;
+    public PageResponse<DonorReqProxy> getAllDonor(int page, int size) {
+        return PageResponse.from(
+                donorRepo.findAll(PageRequest.of(page, size))
+                         .map(mapperUtils::getDonorProxy)
+        );
     }
-
     @Override
     public DonorReqProxy getDonorById(Long id) {
         Optional<Donor> byId = donorRepo.findById(id);
@@ -44,6 +46,18 @@ public class DonorServiceImpl implements DonorService {
 
         Donor donor = byId.get();
 
+        return mapperUtils.getDonorProxy(donor);
+    }
+
+    @Override
+    public DonorReqProxy getDonorByUserId(Long id) {
+        Donor donor = donorRepo.findByUserId(id).get();
+        return mapperUtils.getDonorProxy(donor);
+    }
+
+    @Override
+    public DonorReqProxy getDonorByEmail(String email) {
+        Donor donor = donorRepo.findByEmail(email).get();
         return mapperUtils.getDonorProxy(donor);
     }
 
@@ -83,19 +97,9 @@ public class DonorServiceImpl implements DonorService {
         return "Updated successfully";
     }
 
-
-
-//    @Override
-//    public List<DonorProxy> getDonationHistory(Long donor_id) {
-//
-////        List<Donation> donationHistory = donorRepo.getDonationHistory(donor_id).get();
-////
-////        List<DonationResponseProxy> listofDonation = donationHistory.stream().map(d -> mapperUtils.getDonationResponse(d)).toList();
-////
-////        System.out.println("DONATIONs: " + listofDonation);
-//
-//        return "";
-//    }
-
-
+    @Override
+    public String deleteDonor(Long id) {
+        donorRepo.deleteById(id);
+        return "Delete successfully";
+    }
 }

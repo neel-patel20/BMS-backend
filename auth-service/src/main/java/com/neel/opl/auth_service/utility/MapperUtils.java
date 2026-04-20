@@ -15,9 +15,13 @@ public class MapperUtils {
     @Autowired
     private ObjectMapper objectMapper;
 
-    public Users getUsersEntity (SignUpReqProxy usersReqProxy)
-    {
-        return objectMapper.convertValue(usersReqProxy, Users.class);
+    public Users getUsersEntity(SignUpReqProxy usersReqProxy) {
+        Users user = new Users();
+        user.setEmail(usersReqProxy.getEmail());
+        user.setPassword(usersReqProxy.getPassword());
+        user.setRoles(usersReqProxy.getRoles());
+        // failedAttempts defaults to 0, approvalStatus set by @PrePersist
+        return user;
     }
 
     public SignUpResponseProxy getUserResponse (Users users)

@@ -23,10 +23,22 @@ public class Users {
     private String email;
     private String password;
     private String roles;
-    private Boolean is_approved;
+
+    
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false)
+    private ApprovalStatus approvalStatus;
+
+   
+    private int failedAttempts = 0;
+
+    
+    private LocalDateTime lockTime;
 
     @PrePersist
     public void prePersist() {
-        is_approved = false;
+        if (approvalStatus == null) {
+            approvalStatus = ApprovalStatus.PENDING;
+        }
     }
 }

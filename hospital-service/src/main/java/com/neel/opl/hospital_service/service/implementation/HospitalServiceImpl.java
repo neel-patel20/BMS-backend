@@ -3,16 +3,18 @@ package com.neel.opl.hospital_service.service.implementation;
 import com.neel.opl.hospital_service.entity.Hospital;
 import com.neel.opl.hospital_service.proxy.HospitalReqProxy;
 import com.neel.opl.hospital_service.proxy.HospitalResponseProxy;
+import com.neel.opl.hospital_service.proxy.PageResponse;
 import com.neel.opl.hospital_service.repository.HospitalRepo;
 import com.neel.opl.hospital_service.service.HospitalService;
 import com.neel.opl.hospital_service.utility.MapperUtils;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.PageRequest;
 import org.springframework.stereotype.Service;
 
-import java.util.List;
 import java.util.Optional;
-import java.util.stream.Collectors;
 
+@Slf4j
 @Service
 public class HospitalServiceImpl implements HospitalService {
 
@@ -30,11 +32,11 @@ public class HospitalServiceImpl implements HospitalService {
     }
 
     @Override
-    public List<HospitalResponseProxy> getAllHospital() {
-        List<Hospital> hospitals = hospitalRepo.findAll();
-        return hospitals.stream()
-                .map(mapperUtils::getHospitalResponse)
-                .collect(Collectors.toList());
+    public PageResponse<HospitalResponseProxy> getAllHospital(int page, int size) {
+        return PageResponse.from(
+                hospitalRepo.findAll(PageRequest.of(page, size))
+                            .map(mapperUtils::getHospitalResponse)
+        );
     }
 
     @Override
@@ -73,5 +75,21 @@ public class HospitalServiceImpl implements HospitalService {
         hospitalRepo.save(hospital);
 
         return "Hospital updated successfully";
+    }
+
+    @Override
+    public String deleteHospitel(Long id) {
+        hospitalRepo.deleteById(id);
+        return "Deleted Sucessfully";
+    }
+
+    @Override
+    public HospitalResponseProxy getHospitalByEmail(String email) {
+        Optional<Hospital> hospitalOptional = hospitalRepo.findByEmail(email);
+
+        if (hospitalOptional.isEmpty()) {
+            return null; // or throw exception
+        }
+        return mapperUtils.getHospitalResponse(hospitalOptional.get());
     }
 }

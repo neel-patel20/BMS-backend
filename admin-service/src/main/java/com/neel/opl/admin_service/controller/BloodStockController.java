@@ -2,10 +2,12 @@ package com.neel.opl.admin_service.controller;
 
 import com.neel.opl.admin_service.proxy.BloodStockReqProxy;
 import com.neel.opl.admin_service.proxy.BloodStockResProxy;
+import com.neel.opl.admin_service.proxy.DeductStockReqProxy;
 import com.neel.opl.admin_service.service.BloodStockService;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.cloud.context.config.annotation.RefreshScope;
 import org.springframework.http.*;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.client.RestTemplate;
@@ -47,6 +49,12 @@ public class BloodStockController {
     @PutMapping("/update")
     public String updateBloodStock(@RequestBody BloodStockReqProxy proxy) {
         return bloodStockService.updateBloodStock(proxy);
+    }
+
+    // Called internally by hospital-service when a blood request is approved
+    @PutMapping("/deduct")
+    public ResponseEntity<String> deductBloodStock(@RequestBody DeductStockReqProxy req) {
+        return ResponseEntity.ok(bloodStockService.deductBloodStock(req.getBloodGroup(), req.getUnits()));
     }
 
     @GetMapping("/validate-token")

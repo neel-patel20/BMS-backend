@@ -5,6 +5,7 @@ import com.neel.opl.admin_service.exception.Response;
 import com.neel.opl.admin_service.myexceptions.NotFoundException;
 import jakarta.persistence.EntityNotFoundException;
 import jakarta.servlet.http.HttpServletRequest;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
@@ -18,6 +19,7 @@ import java.time.LocalDateTime;
 import java.util.HashMap;
 import java.util.Map;
 
+@Slf4j
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 
@@ -119,13 +121,12 @@ public class GlobalExceptionHandler {
 
     @ExceptionHandler(Exception.class)
     public ResponseEntity<Response> handleAllExceptions(Exception ex, HttpServletRequest req) {
+        log.error("Unhandled exception at {}: {}", req.getRequestURI(), ex.getMessage(), ex);
         Response rs = new Response();
-        rs.setMessage("Internal server error");
+        rs.setMessage(ex.getMessage()); // surface real message instead of hiding it
         rs.setStatus(String.valueOf(HttpStatus.INTERNAL_SERVER_ERROR));
         rs.setDateTime(LocalDateTime.now());
         rs.setPath(req.getRequestURI());
-        // Log internally for debugging
-        ex.printStackTrace();
         return new ResponseEntity<>(rs, HttpStatus.INTERNAL_SERVER_ERROR);
     }
 }

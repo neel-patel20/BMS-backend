@@ -1,0 +1,21 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-server
+  profiles:
+    active: jdbc
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/bms-config
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  cloud:
+    config:
+      server:
+        jdbc:
+          sql: SELECT `KEY`, `VALUE` FROM PROPERTIES WHERE APPLICATION=? AND PROFILE=? AND LABEL=?
+          default-label: main

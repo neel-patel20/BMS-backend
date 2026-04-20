@@ -3,21 +3,17 @@ package com.neel.opl.service_gateway.util;
 import io.jsonwebtoken.*;
 import io.jsonwebtoken.io.Decoders;
 import io.jsonwebtoken.security.Keys;
-import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 
 import javax.crypto.SecretKey;
-import java.util.Base64;
 
 @Component
-public class JwtValidateUtil {
+public class JwtUtil {
 
     private final String secret="VQ8PqaN_tJUZq1c6Z0N5P2O-odPB4e7-zgEkyUZYYWc";
 
 
     public Claims extractClaims(String token) {
-
-
 
         byte[] decode = Decoders.BASE64URL.decode(secret);
 

@@ -8,9 +8,15 @@ import com.neel.opl.hospital_service.proxy.BloodRequestResponseProxy;
 import java.util.List;
 
 public interface BloodRequestService {
-        public String addBloodRequest(BloodRequestReqProxy bloodRequestReqProxy);
+        String addBloodRequest(BloodRequestReqProxy bloodRequestReqProxy);
 
-        public List<BloodRequestResponseProxy> getAllBloodRequest();
+        List<BloodRequestResponseProxy> getAllBloodRequest();
 
-        public List<BloodRequestResponseProxy> getByHospital(Long id);
+        List<BloodRequestResponseProxy> getByHospital(Long id);
+
+        // Approve: checks stock in admin-service, deducts if available
+        String approveRequest(Long requestId);
+
+        // Reject: simply marks the request as REJECTED
+        String rejectRequest(Long requestId);
 }

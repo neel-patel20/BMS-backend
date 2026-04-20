@@ -18,6 +18,7 @@ public class HospitalReqProxy {
     @Email(message = "Enter Valid email")
     @NotBlank(message = "Email can't be blank")
     private String email;
+    private Long userId;
     @Size(min = 10,max = 10,message = "Phone number must be 10 digit")
     private String phone;
     @NotBlank(message = "You must need to enter liceneseNumber")

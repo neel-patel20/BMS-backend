@@ -29,16 +29,18 @@ public class MapperUtils {
         response.setName(hospital.getHospitalName());
         response.setAddress(hospital.getAddress());
         response.setContact(hospital.getPhone());
+        response.setEmail((hospital.getEmail()));
+        response.setLicenseNumber(hospital.getLicenseNumber());
 
 
-        if (hospital.getBloodRequests() != null) {
-            response.setBloodRequests(
-                    hospital.getBloodRequests()
-                            .stream()
-                            .map(BloodRequest::getId)
-                            .toList()
-            );
-        }
+//        if (hospital.getBloodRequests() != null) {
+//            response.setBloodRequests(
+//                    hospital.getBloodRequests()
+//                            .stream()
+//                            .map(BloodRequest::getId)
+//                            .toList()
+//            );
+//        }
         return response;
 
     }
@@ -58,13 +60,8 @@ public class MapperUtils {
 
         bloodRequestResponseProxy.setRequired_date(bloodRequest.getRequired_date());
         bloodRequestResponseProxy.setStatus(bloodRequest.getStatus());
+        bloodRequestResponseProxy.setHosptial_name(bloodRequest.getHospital().getHospitalName());
 
-
-        if(bloodRequest.getHospital()!=null)
-        {
-            bloodRequestResponseProxy.setHospital(bloodRequest.getHospital().getId());
-            bloodRequestResponseProxy.setHosptial_name(bloodRequest.getHospital().getHospitalName());
-        }
         return  bloodRequestResponseProxy;
     }
 

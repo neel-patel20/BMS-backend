@@ -12,7 +12,9 @@ import java.util.List;
 public class HospitalResponseProxy {
     private Long id;
     private String name;
+    private  String email;
     private String address;
     private String contact;
-    private List<Long> bloodRequests;
+    private String licenseNumber;
+//    private List<Long> bloodRequests;
 }

@@ -15,5 +15,7 @@ public interface BloodStockService {
 
     String updateBloodStock(BloodStockReqProxy proxy);
 
+    String deductBloodStock(String bloodGroup, Double units);
+
 
 }

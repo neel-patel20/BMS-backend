@@ -69,5 +69,27 @@ public class BloodStockServiceImpl implements BloodStockService {
         return "Blood stock updated successfully";
     }
 
+    @Override
+    public String deductBloodStock(String bloodGroup, Double units) {
+        System.out.println(bloodGroup);
+        BloodStock stock = bloodStockRepo.findByBloodGroup(bloodGroup);
+        System.out.println(stock);
+        System.out.println(stock.getUnitsAvailable());
+        if (stock == null) {
+            return "STOCK_NOT_FOUND";
+        }
+
+        int requested = units.intValue();
+        System.out.println("Requested "+requested);
+        if (stock.getUnitsAvailable() < requested) {
+            return "INSUFFICIENT_STOCK";
+        }
+
+        stock.setUnitsAvailable(stock.getUnitsAvailable() - requested);
+        bloodStockRepo.save(stock);
+
+        return "DEDUCTED";
+    }
+
 
 }
