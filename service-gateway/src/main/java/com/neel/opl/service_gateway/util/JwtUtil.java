@@ -34,15 +34,8 @@ public class JwtValidateUtil {
         try {
             extractClaims(token);
             return true;
-        } catch (ExpiredJwtException e) {
-            System.out.println("Token expired");
-        } catch (MalformedJwtException e) {
-            System.out.println("Malformed token");
-        } catch (UnsupportedJwtException e) {
-            System.out.println("Unsupported token");
-        } catch (SecurityException e) {
-            System.out.println("Invalid signature");
-        } catch (Exception e) {
+        }
+         catch (Exception e) {
             System.out.println("Unknown token error: " + e.getMessage());
         }
         return false;
